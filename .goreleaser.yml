@@ -97,7 +97,7 @@ release:
 
     ```sh
     dconsole plugin install \
-      --url=https://github.com/gheydon/dconsole-acquia/releases/download/{{ .Tag }}/dconsole-acquia_{{ .Version }}_darwin_all.tar.gz
+      --url=https://github.com/dconsole/dconsole-acquia/releases/download/{{ .Tag }}/dconsole-acquia_{{ .Version }}_darwin_all.tar.gz
     ```
 
     Pick the right asset for your OS/arch. All artifacts are checksummed
